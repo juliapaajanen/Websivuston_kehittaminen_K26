@@ -1,0 +1,1 @@
+Websivuston kehittäminen ND00CC04-3005 -kurssin kansio, jonne tulee kurssilla palautettavat kuusi workshop-tehtävää ja viimeinen kurssitehtävä, jossa rakennetaan omat verkkosivut.
