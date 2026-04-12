@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="fi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Julian sivu</title>
+    <style>
+      h1,
+      h2 {
+        color: green;
+      }
+    </style>
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+
+  <!-- Sivun sisältö -->
+  <body>
+    <!-- Pääotsikko, esittelyteksti ja kuva-->
+    <div class="intro">
+      <div class="intro-text">
+        <h1>Julia</h1>
+        <p>
+          Nautin tällä hetkellä erityisesti kevään valoisista illoista ja saan
+          paljon iloa naapurin koirien kanssa lenkkeilystä, kun omaa koiraa ei
+          vielä ole. Arjen luksusta on mennä välillä johonkin merenrannalla
+          olevaan yleiseen saunaan. Tunnelma on yhteisöllinen, ihmiset ovat
+          mukavia ja saunassa tulee usein kiinnostavia keskusteluita
+          ventovieraiden kanssa. Yöpöydälläni on kasa kirjoja, joiden teemat
+          vaihtelevat koirien käyttäytymisestä, sosiaalisen median haasteisiin
+          sekä maailman syntyyn. Yksi mielenkiintoisimmista kirjoista, jota luen
+          on Kadonnut keskittymiskyky, jonka on kirjoittanut brittiläinen
+          ex-toimittaja ja tietokirjailija Johann Hari. En ole päässyt kirjassa
+          vielä ihan loppuun, mutta se on herättänyt paljon ajatuksia ympäristön
+          ja yhteiskunnan vaikutuksista meidän jokaisen keskittymiskykyyn.
+        </p>
+      </div>
+      <img src="./images/IMG_0716_copy.JPG" alt="Julian kasvokuva" />
+    </div>
+
+    <div class="interests">
+      <!-- Lista harrastuksista -->
+      <div class="hobbies">
+        <h2>Harrastukseni tällä hetkellä</h2>
+        <ul>
+          <li>Ryhmäliikuntatunnit</li>
+          <li>Kirjojen lukeminen</li>
+          <li>Melonta kesällä</li>
+        </ul>
+      </div>
+
+      <!-- Linkki YouTubeen -->
+      <div class="youtube">
+        <h2>Suosikki YouTube-kanavani</h2>
+        <a style="color: #ca5816" href="https://www.youtube.com/@nevertoosmall"
+          >Vieraile Never Too Small -YouTube-kanavalla</a
+        >
+      </div>
+    </div>
+
+    <!-- Taulukko kursseihin liittyvistä fiiliksistä -->
+    <div class="studies">
+      <h2 id="h2-studies">Fiilis opintojakson kursseista</h2>
+      <table>
+        <tr>
+          <th width="300">Kurssin nimi</th>
+          <th width="150">Fiilis kurssista</th>
+        </tr>
+        <tr>
+          <td width="300">Professional Communication in English</td>
+          <td width="150">🤩</td>
+        </tr>
+        <tr>
+          <td width="300">Websivuston kehittäminen</td>
+          <td width="150">😅</td>
+        </tr>
+        <tr>
+          <td width="300">Liiketoimintaympäristöt</td>
+          <td width="150">😧</td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- Yhteydenottolomake -->
+    <div class="form">
+      <h2>Ota yhteyttä</h2>
+      <form>
+        <div>
+          <label for="name">Nimi:</label>
+          <input type="text" id="name" name="nimi" required />
+        </div>
+
+        <div>
+          <label for="email">Sähköposti:</label>
+          <input type="email" id="email" name="sähköposti" required />
+        </div>
+
+        <div>
+          <input type="submit" value="Lähetä" />
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
