@@ -1,0 +1,143 @@
+/* Koko sivun tyyliasetukset */
+body {
+    background-color: whitesmoke;
+}
+
+/* Sivun pääsisällön tyyliasetukset */
+main {
+    background-color: whitesmoke;
+    color: black;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    margin-top: 80px;
+    margin-bottom: 80px;
+    margin-right: 60px;
+    margin-left: 60px;
+}
+
+/* Sivun osioiden tyyliasetukset */
+section {
+    margin-bottom: 70px;
+}
+
+/* Yläosan headerin tyyliasetukset */
+header {
+    display: grid;
+    grid-template-columns: 1fr 3fr;
+    background-color: rgb(182, 209, 182);
+    color: black;
+    font-family: Helvetica, Arial, sans-serif;
+    padding: 30px;
+}
+
+/* Navigaatio-listan tyyliasetukset */
+ul {
+    display: flex;
+    list-style: none;
+}
+
+/* Yksittäisten navigaatio-listan elementtien tyyliasetukset */
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+/* Yksittäisten navigaatio-listan elementtien tyyliasetukset, kun hiiri on tekstin päällä */
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* H1 otsikon tyyliasetukset */
+h1 {
+    font-size: 18px;
+}
+
+/* H2 otsikon tyyliasetukset */
+h2 {
+    font-size: 25px;
+}
+
+/* Alaosan footerin tyyliasetukset */
+footer {
+    background-color: rgb(182, 209, 182);
+    color: black;
+    font-family: Helvetica, Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+/* Yhteystiedot osion tyyliasetukset */
+#yhteystiedot {
+    border-style: solid;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+}
+
+
+/* WS04 tehtävän tyyliasetukset alkavat tästä eteenpäin */
+
+/* Koko grid layoutin tyyliasetukset */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 10px;
+}
+
+/* Yksittäisen grid-solun tyyliasetukset */
+.grid-item {
+    background-color: rgb(227, 189, 189);
+    padding: 20px;
+    text-align: center;
+}
+
+/* Koko flex layoutin tyyliasetukset */
+.flex-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+}
+
+/* Yksittäisen flex-boksin tyyliasetukset */
+.box {
+    background-color: rgb(184, 216, 227);
+    padding: 70px;
+    text-align: center;
+}
+
+/* Resposiivisen media query boksin tyyliasetukset */
+.responsive-box {
+    padding: 20px;
+    text-align: center;
+}
+
+/* Tyyliasetukset responsive-boxille, kun ruutu on 600px tai pienempi */
+@media (max-width: 600px) {
+    .responsive-box {
+        background-color: rgb(227, 189, 189);
+    }
+}
+
+/* Tyyliasetukset responsive-boxille, kun ruutu on 601px tai suurempi */
+@media (min-width: 601px) {
+    .responsive-box {
+        background-color: rgb(190, 193, 225);
+    }
+}
+
+/* Omat media query lisäykset alkavat tästä eteenpäin */
+
+/* Tyyliasetukset grid- ja flex-containerille, kun ruutu on 600px tai pienempi */
+@media (max-width: 1000px) {
+    .grid-container {
+        grid-template-columns: 1fr;
+    }
+    .flex-container {
+        flex-direction: column;
+    }
+}
