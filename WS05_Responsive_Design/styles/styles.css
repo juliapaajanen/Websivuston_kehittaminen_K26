@@ -1,0 +1,148 @@
+/* Koko sivun tyyliasetukset */
+body {
+    background-color: whitesmoke;
+    color: black;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 18px;
+}
+
+/* H1 otsikon tyyliasetukset */
+h1 {
+    font-size: 18px;
+}
+
+/* H2 otsikon tyyliasetukset */
+h2 {
+    font-size: 25px;
+}
+
+/* Yläosan headerin tyyliasetukset */
+header {
+    background-color: rgb(182, 209, 182);
+    color: black;
+    font-family: Helvetica, Arial, sans-serif;
+    padding: 30px;
+}
+
+/* Yksittäisten navigaatio-listan elementtien tyyliasetukset */
+nav a {
+    text-decoration: none;
+    color: black;
+    font-size: 18px;
+    font-weight: bold;
+    padding: 10px;
+}
+
+/* Yksittäisten navigaatio-listan elementtien tyyliasetukset, kun hiiri on tekstin päällä */
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Hampurilaisvalikon tyyliasetukset */
+button {
+    background-color: whitesmoke;
+    color: black;
+    font-family: Helvetica, Arial, sans-serif;
+    font-size: 18px;
+    border-style: solid;
+    border-radius: 10px;
+    text-align: center;
+    padding: 10px;
+}
+
+/* Yhteystiedot osion tyyliasetukset */
+.yhteystiedot {
+    border-style: solid;
+    border-radius: 10px;
+    text-align: center;
+    padding: 20px;
+    margin: 40px;
+}
+
+/* Alaosan footerin tyyliasetukset */
+footer {
+    background-color: rgb(182, 209, 182);
+    color: black;
+    font-family: Helvetica, Arial, sans-serif;
+    text-align: center;
+    padding: 30px;
+}
+
+/* WS05 tehtävät alkavat tästä*/
+
+/* Responsiivinen navigaatio */
+.responsive-nav .nav-list {
+    display: flex;
+    list-style: none;
+}
+
+@media (max-width: 600px) {
+    .responsive-nav .nav-list {
+        display: none;
+    }
+}
+    .responsive-nav .menu-toggle {
+        display: block;
+}
+
+/* Omat lisäykset responsiiviseen navigaatioon */
+.responsive-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* Responsiivinen kuva */
+.responsive-image {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Omat lisäykset responsiiviseen kuvaan */
+.image-container {
+    width: 100%;
+    height: 250px;
+    overflow: hidden;
+}
+
+.image-container .responsive-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Responsiivinen layout */
+.responsive-container {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.column {
+    flex: 1;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .column {
+        flex: 100%;
+    }
+
+}
+
+/* Media query boxin taustavärin vaihtuminen näytön leveyden perusteella */
+.media-query-box {
+    padding: 20px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .media-query-box {
+        background-color: lightcoral;
+    }
+}
+
+@media (min-width: 601px) {
+    .media-query-box {
+        background-color: lightblue;
+    }
+}
