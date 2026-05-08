@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+  <!------- HEAD ------->
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Julia sivu</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+  </head>
+  <!------- BODY ------->
+  <body>
+    <header>
+      <!------- NAVIGOINTI ------->
+      <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container-fluid">
+          <a class="navbar-brand" href="#">Julian sivu</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarNav"
+            aria-controls="navbarNav"
+            aria-expanded="false"
+            aria-label="Toggle navigation"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="#">Koti</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#lainaukset">Lainaukset</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#retkikohteet">Retkikohteet</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <!------- ALERT ------->
+      <div class="alert alert-warning text-center" role="alert">
+        Pahoittelemme teknisestä viasta aiheutuvaa häiriötä.
+      </div>
+      <!------- OTSIKKO JA ESITTELYTEKSTI ------->
+      <h1 class="text-center display-4 my-5 p-3">Hei, olen Julia!</h1>
+      <p class="mx-5">
+        Opiskelen ammattikorkeakoulussa ensimmäistä vuotta it-tradenomiksi.
+        Kiinnostuin edellisessä työssäni verkkosivujen suunnittelusta, kun olin
+        mukana tekemässä yrityksemme uutta verkkosivua. Siitä syttyi kipinä
+        oppia lisää web-kehityksestä. En tiedä vielä, mihin suuntaan haluan
+        erikoistua opinnoissani tai tulevaisuudessa, mutta web-kehityksen kurssi
+        on antanut jo nyt hyvän perusymmärryksen html-koodista ja css-tyyleistä.
+      </p>
+      <!------- GRID LAYOUT & BUTTONS / LAINAUKSET ------->
+      <h2 class="text-center my-5" id="lainaukset">
+        Kolme vaikuttavaa naista ja lainausta
+      </h2>
+      <div class="container bg-white mb-5">
+        <div class="row bg-white g-5">
+          <div class="col-md-4 col-12">
+            <div class="bg-light h-100 p-5 rounded">
+              <p>
+                "Do the best you can until you know better. Then when you know
+                better, do better." - Maya Angelou
+              </p>
+              <button class="btn btn-secondary">Lue Mayasta</button>
+            </div>
+          </div>
+          <div class="col-md-4 col-12">
+            <div class="bg-light h-100 p-5 rounded">
+              <p>
+                "The future belongs to those who believe in the beauty of their
+                dreams." - Eleanor Roosevelt
+              </p>
+              <button class="btn btn-secondary">Lue Eleanorista</button>
+            </div>
+          </div>
+          <div class="col-md-4 col-12">
+            <div class="bg-light h-100 p-5 rounded">
+              <p>
+                "True belonging doesn't require you to change who you are; it
+                requires you to be who you are." - Brené Brown
+              </p>
+              <button class="btn btn-secondary">Lue Brenéstä</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!------- GRID LAYOUT / CARDS ------->
+      <h2 class="text-center my-5" id="retkikohteet">
+        Kolme kivaa retkikohdetta
+      </h2>
+      <div class="container">
+        <div class="row g-3">
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 d-flex justify-content-center"
+            id="oro"
+          >
+            <div class="card p-3" style="width: 18rem">
+              <img
+                src="./images/IMG_oro_bootstrap.JPG"
+                class="card-img-top"
+                alt="Merimaisema Örön saarelta"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Örö</h5>
+                <p class="card-text">Telttaretki Örön saarelle.</p>
+                <a href="#oro" class="btn btn-success">Lue reissublogi</a>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 d-flex justify-content-center"
+            id="rosala"
+          >
+            <div class="card p-3" style="width: 18rem">
+              <img
+                src="./images/IMG_rosala_bootstrap.JPG"
+                class="card-img-top"
+                alt="Saunarakennus metsässä"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Rosala</h5>
+                <p class="card-text">Ekomajoittuminen Rosalan saarella.</p>
+                <a href="#rosala" class="btn btn-success">Lue reissublogi</a>
+              </div>
+            </div>
+          </div>
+          <div
+            class="col-lg-4 col-md-6 col-sm-12 d-flex justify-content-center"
+            id="hogsara"
+          >
+            <div class="card p-3" style="width: 18rem">
+              <img
+                src="./images/IMG_hogsara_bootstrap.JPG"
+                class="card-img-top"
+                alt="Maalaismaisema Högsåran saarella"
+              />
+              <div class="card-body">
+                <h5 class="card-title">Högsåra</h5>
+                <p class="card-text">Kahvilavisiitti Högsåran saarelle.</p>
+                <a href="#hogsara" class="btn btn-success">Lue reissublogi</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <!------- FOOTER ------->
+    <footer class="bg-light mt-5 p-5 text-center">
+      <p>&copy; 2026 Julia</p>
+    </footer>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
